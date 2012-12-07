@@ -6,14 +6,15 @@ PubReader view.
 
 ## Quick Start
 
-Create a directory that is served by an HTTP server.  Then:
+Create a directory that is served by an HTTP server.  Then, from a bash shell with
+that as the current working directory:
 
     git clone https://github.com/NCBITools/PubReader.git
     cd test
     ./make-test-pages.sh
 
 Point your browser to http://<em>location</em>/PubReader/test/test-article.html,
-where _location_ is the domain and path of the repository directory, as served
+where _location_ is the domain and path of the repository parent directory, as served
 by your HTTP server.
 
 
