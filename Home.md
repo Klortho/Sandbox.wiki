@@ -20,8 +20,6 @@ by your HTTP server.
 
 ## Public domain notice
 
---------------------------------------------------------------------------------
-
 This work is in the public domain and may be reproduced, published or
 otherwise used without the permission of the National Library of Medicine (NLM).
 
@@ -34,4 +32,3 @@ using this software or data. The NLM and the U.S. Government disclaim all
 warranties, express or implied, including warranties of performance,
 merchantability or fitness for any particular purpose.
 
---------------------------------------------------------------------------------
