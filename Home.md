@@ -4,7 +4,7 @@ This is a summary of the dependencies for this library.
 
 ##jQuery 1.7.2
 
-###Files:
+Files:
 * lib/js/jquery-1.7.2.min.js
 * lib/js/jquery-1.7.2.js
 
@@ -15,7 +15,7 @@ from [this
 zipball](https://github.com/necolas/normalize.css/zipball/03575299fc8cba752a51fece7c35343085d6ed09)
 (latest commit to master as of 6/28/2012).
 
-###Files:
+Files:
 * lib/css/normalize.css
 
 ##figpopup
