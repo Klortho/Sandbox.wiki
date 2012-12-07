@@ -18,6 +18,8 @@ where _location_ is the domain and path of the repository parent directory, as s
 by your HTTP server.
 
 
+## Public domain notice
+
 --------------------------------------------------------------------------------
 
 This work is in the public domain and may be reproduced, published or
