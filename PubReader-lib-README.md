@@ -72,3 +72,13 @@ v1.1, 3/7/2010.  From http://benalman.com/projects/jquery-throttle-debounce-plug
 
 Files:
 * lib/js/jquery.throttle.js
+
+##MathJax
+
+This is an external dependency, meaning the library is not included in this GitHub
+repository.
+
+Currently, the test files load MathJax version 2.1, from their CDN.  See
+test/test-page.xsl.
+
+
