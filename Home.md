@@ -28,7 +28,7 @@ but has evolved.  See [this thread](http://www.ncbi.nlm.nih.gov/mailman/pipermai
 from jats-reader-dev list.
 The PubReader changes may eventually be merged back into the PMC trunk.
 
-###Files:
+Files:
 * lib/css/figpopup.css
 * lib/js/figpopup.js
 
@@ -39,14 +39,14 @@ forked from [Patrick64/jquerytools](https://github.com/Patrick64/jquerytools),
 which was forked from
 [jquerytools/jquerytools](https://github.com/jquerytools/jquerytools).
 
-###Files:
+Files:
 * lib/js/rangeinput.js
 
 ##Modernizr
 A custom version of modernizr, built from http://modernizr.com/download/.
 See the file's header to see exactly what is included.
 
-###Files:
+Files:
 * lib/js/modernizr.jr.min.js
 * lib/js/modernizr.jr.js
 
@@ -57,18 +57,18 @@ which is a fork of
 
 The change was to allow multiple event handlers to be bound to swipe events.
 
-###Files:
+Files:
 * lib/js/jquery.touchSwipe.js
 
 ## hoverIntent.js
 Version r5, 2007, from http://cherne.net/brian/resources/jquery.hoverIntent.html.
 
-###Files:
+Files:
 * lib/js/jquery.hoverIntent.js
 
 ##jQuery throttle / debounce
 
 v1.1, 3/7/2010.  From http://benalman.com/projects/jquery-throttle-debounce-plugin/.
 
-###Files:
+Files:
 * lib/js/jquery.throttle.js
