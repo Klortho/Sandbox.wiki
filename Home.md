@@ -12,7 +12,7 @@ Create a directory that is served by an HTTP server.  Then:
   cd test
   ./make-test-pages.sh
 
-Point your browser to http://<em>location<em>/PubReader/test/test-article.html,
+Point your browser to http://<em>location</em>/PubReader/test/test-article.html,
 where _location_ is the domain and path of the repository directory, as served
 by your HTTP server.
 
