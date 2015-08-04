@@ -1,4 +1,4 @@
-<table>
+<table style="color: red">
   <tr>
     <td>First</td>
   </tr>
