@@ -1,3 +1,6 @@
+<div style='background-color: blue;'>
+foo
+</div>
 <table style="color: red">
   <tr>
     <td>First</td>
